@@ -1855,7 +1855,7 @@
 		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 48 -->
 	</terrestrial>
 
-	<terrestrial name="Beacon Hill A, Torbay (Europe DVB-T/T2)" flags="5" countrycode="GBR">
+	<terrestrial name="Beacon Hill A, Torbay (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- TQ4 7PF -->
 		<transponder centre_frequency="626000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 40 -->
 		<transponder centre_frequency="634000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 41 -->
 		<transponder centre_frequency="642000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 42 -->
@@ -1864,25 +1864,24 @@
 		<transponder centre_frequency="682000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 47 (HD) -->
 	</terrestrial>
 
-	<terrestrial name="Black Hill (Europe DVB-T/T2)" flags="5" countrycode="GBR">
+	<terrestrial name="Black Hill (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- ML7 4NZ -->
 		<transponder centre_frequency="546000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 30 -->
-		<transponder centre_frequency="602000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 37 -->
 		<transponder centre_frequency="626000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 40 (HD) -->
 		<transponder centre_frequency="634000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 41 -->
 		<transponder centre_frequency="650000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 43 -->
 		<transponder centre_frequency="658000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 44 -->
 		<transponder centre_frequency="674000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 46 -->
+		<transponder centre_frequency="682000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 47 -->
 	</terrestrial>
 
-	<terrestrial name="Caldbeck, Cumbria (Europe DVB-T/T2)" flags="5" countrycode="GBR">
+	<terrestrial name="Caldbeck, Cumbria (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- CA7 1EW -->
+		<transponder centre_frequency="482000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 22 (HD) -->
 		<transponder centre_frequency="490000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 23 -->
-		<transponder centre_frequency="498000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 24 -->
 		<transponder centre_frequency="506000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 25 -->
 		<transponder centre_frequency="514000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 26 -->
-		<transponder centre_frequency="522000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 27 -->
 		<transponder centre_frequency="530000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 28 -->
+		<transponder centre_frequency="538000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 29 -->
 		<transponder centre_frequency="546000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 30 -->
-		<transponder centre_frequency="642000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 42 (HD) -->
 	</terrestrial>
 
 	<terrestrial name="Craigkelly, Fife (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- KY3 9HW -->
@@ -1909,6 +1908,7 @@
 		<transponder centre_frequency="482000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 22 -->
 		<transponder centre_frequency="506000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 25 -->
 		<transponder centre_frequency="530000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 28 (HD) -->
+		<transponder centre_frequency="554000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 31 -->
 		<transponder centre_frequency="562000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 32 -->
 		<transponder centre_frequency="578000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 34 -->
 		<transponder centre_frequency="586000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 35 -->
@@ -1925,6 +1925,8 @@
 	</terrestrial>
 
 	<terrestrial name="Hannington (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- RG26 5UD -->
+		<transponder centre_frequency="562000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 32 -->
+		<transponder centre_frequency="578000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 34 -->
 		<transponder centre_frequency="618000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 39 (HD) -->
 		<transponder centre_frequency="626000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 40 -->
 		<transponder centre_frequency="642000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 42 -->
@@ -1944,6 +1946,7 @@
 	</terrestrial>
 
 	<terrestrial name="Oxford (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- OX3 9ST -->
+		<transponder centre_frequency="482000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 22 -->
 		<transponder centre_frequency="538000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 29 -->
 		<transponder centre_frequency="554000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 31 -->
 		<transponder centre_frequency="602000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 37 -->
@@ -1963,7 +1966,7 @@
 		<transponder centre_frequency="666000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 45 (HD) -->
 	</terrestrial>
 
-	<terrestrial name="Redruth (Europe DVB-T/T2)" flags="5" countrycode="GBR">
+	<terrestrial name="Redruth (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- TR16 6JU -->
 		<transponder centre_frequency="562000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 32 -->
 		<transponder centre_frequency="570000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 33 -->
 		<transponder centre_frequency="634000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 41 -->
@@ -1972,13 +1975,14 @@
 		<transponder centre_frequency="690000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 48 -->
 	</terrestrial>
 
-	<terrestrial name="Reigate (Europe DVB-T/T2)" flags="5" countrycode="GBR">
+	<terrestrial name="Reigate (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- RH2 9RN -->
 		<transponder centre_frequency="474000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 21 -->
 		<transponder centre_frequency="490000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 23 -->
 		<transponder centre_frequency="498000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 24 -->
 		<transponder centre_frequency="514000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 26 -->
 		<transponder centre_frequency="522000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 27 -->
 		<transponder centre_frequency="546000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 30 (HD) -->
+		<transponder centre_frequency="586000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 35 -->
 	</terrestrial>
 
 	<terrestrial name="Ridge Hill (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- HR8 2PG -->
@@ -2001,7 +2005,8 @@
 		<transponder centre_frequency="602000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 37 -->
 	</terrestrial>
 
-	<terrestrial name="Salisbury (Europe DVB-T/T2)" flags="5" countrycode="GBR">
+	<terrestrial name="Salisbury (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- SP2 8BU -->
+		<transponder centre_frequency="490000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 23 -->
 		<transponder centre_frequency="538000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 29 -->
 		<transponder centre_frequency="554000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 31 -->
 		<transponder centre_frequency="602000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 37 -->
@@ -2020,6 +2025,7 @@
 	</terrestrial>
 
 	<terrestrial name="Sutton Coldfield, Birmingham (Europe DVB-T/T2)" flags="5" countrycode="GBR"> <!-- B75 5JJ -->
+		<transponder centre_frequency="594000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 36 -->
 		<transponder centre_frequency="618000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 39 -->
 		<transponder centre_frequency="626000000" bandwidth="0" system="1" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 40 (HD) -->
 		<transponder centre_frequency="642000000" bandwidth="0" system="0" constellation="3" guard_interval="4" transmission_mode="2" hierarchy_information="4" inversion="2" /> <!-- Ch 42 -->
