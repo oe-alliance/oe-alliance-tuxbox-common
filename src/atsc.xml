@@ -80,33 +80,6 @@
 		<transponder frequency="797000000" modulation="6"/>
 		<transponder frequency="803000000" modulation="6"/>
 	</atsc>
-	<atsc name="ATSC Atlant,Ga. 8VSB" flags="1">
-		<transponder frequency="177000000" modulation="6"/>
-		<transponder frequency="183000000" modulation="6"/>
-		<transponder frequency="189000000" modulation="6"/>
-		<transponder frequency="195000000" modulation="6"/>
-		<transponder frequency="207000000" modulation="6"/>
-		<transponder frequency="473000000" modulation="6"/>
-		<transponder frequency="503000000" modulation="6"/>
-		<transponder frequency="509000000" modulation="6"/>
-		<transponder frequency="515000000" modulation="6"/>
-		<transponder frequency="539000000" modulation="6"/>
-		<transponder frequency="551000000" modulation="6"/>
-		<transponder frequency="563000000" modulation="6"/>
-		<transponder frequency="569000000" modulation="6"/>
-		<transponder frequency="575000000" modulation="6"/>
-		<transponder frequency="587000000" modulation="6"/>
-		<transponder frequency="599000000" modulation="6"/>
-		<transponder frequency="617000000" modulation="6"/>
-		<transponder frequency="623000000" modulation="6"/>
-		<transponder frequency="635000000" modulation="6"/>
-		<transponder frequency="641000000" modulation="6"/>
-		<transponder frequency="647000000" modulation="6"/>
-		<transponder frequency="653000000" modulation="6"/>
-		<transponder frequency="659000000" modulation="6"/>
-		<transponder frequency="677000000" modulation="6"/>
-		<transponder frequency="803000000" modulation="6"/>
-	</atsc>
 	<atsc name="ATSC Cable TV - 256-QAM" flags="1">
 		<transponder frequency="57000000" modulation="5"/>
 		<transponder frequency="63000000" modulation="5"/>
