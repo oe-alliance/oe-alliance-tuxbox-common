@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	T2MI streams that are not listed on the LyngSat satellite pages, only on the
+	pages of the single transponders. tools/apply_t2mi_overrides.py adds them to
+	src/satellites.xml after every update, so they are not lost.
+
+	One line per T2MI stream:
+		position      orbital position as in satellites.xml (160 = 16.0E, -300 = 30.0W)
+		frequency     as in satellites.xml, matched within 2 MHz
+		polarization  as in satellites.xml (0 = H, 1 = V, 2 = L, 3 = R)
+		is_id         MIS stream id (optional, only for transponders with several streams)
+		t2mi_plp_id   PLP id of the stream
+		t2mi_pid      PID that carries the T2MI stream (4096 is the enigma2 default)
+		source        where the values come from (optional, for reference only)
+
+	If satellites.xml already has the transponder with this PLP, t2mi_pid is added to it.
+	Otherwise a copy of the transponder with this PLP and PID is added.
+	List PID 4096 too when a PLP is also sent on other PIDs, so one line keeps the default.
+
+	Filled from the LyngSat transponder pages of all T2MI transponders in satellites.xml (2026-12-09).
+-->
+<t2mi>
+	<!-- 8.0W Eutelsat 8 West B, 3732 L -->
+	<stream position="-81" frequency="3732000" polarization="2" is_id="171" t2mi_plp_id="0" t2mi_pid="4097" source="https://www.lyngsat.com/muxes/Eutelsat-8-West-B_C_3732-L.html" />
+	<stream position="-81" frequency="3732000" polarization="2" is_id="173" t2mi_plp_id="2" t2mi_pid="4099" source="https://www.lyngsat.com/muxes/Eutelsat-8-West-B_C_3732-L.html" />
+	<!-- 3.0E Eutelsat 3B, 4063 L -->
+	<stream position="31" frequency="4063000" polarization="2" is_id="1" t2mi_plp_id="1" t2mi_pid="4096" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4063-L.html" />
+	<stream position="31" frequency="4063000" polarization="2" is_id="4" t2mi_plp_id="0" t2mi_pid="4098" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4063-L.html" />
+	<stream position="31" frequency="4063000" polarization="2" is_id="4" t2mi_plp_id="1" t2mi_pid="4098" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4063-L.html" />
+	<stream position="31" frequency="4063000" polarization="2" is_id="5" t2mi_plp_id="0" t2mi_pid="4100" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4063-L.html" />
+	<stream position="31" frequency="4063000" polarization="2" is_id="5" t2mi_plp_id="1" t2mi_pid="4100" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4063-L.html" />
+	<!-- 3.0E Eutelsat 3B, 4099 L -->
+	<stream position="31" frequency="4099000" polarization="2" is_id="2" t2mi_plp_id="0" t2mi_pid="4097" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4099-L.html" />
+	<stream position="31" frequency="4099000" polarization="2" is_id="2" t2mi_plp_id="1" t2mi_pid="4097" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4099-L.html" />
+	<stream position="31" frequency="4099000" polarization="2" is_id="3" t2mi_plp_id="0" t2mi_pid="4099" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4099-L.html" />
+	<stream position="31" frequency="4099000" polarization="2" is_id="3" t2mi_plp_id="1" t2mi_pid="4099" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4099-L.html" />
+	<stream position="31" frequency="4099000" polarization="2" is_id="3" t2mi_plp_id="2" t2mi_pid="4099" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4099-L.html" />
+	<stream position="31" frequency="4099000" polarization="2" is_id="3" t2mi_plp_id="3" t2mi_pid="4099" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4099-L.html" />
+	<stream position="31" frequency="4099000" polarization="2" is_id="3" t2mi_plp_id="4" t2mi_pid="4099" source="https://www.lyngsat.com/muxes/Eutelsat-3B_Global_4099-L.html" />
+	<!-- 4.8E Astra 4A, 12073 H -->
+	<stream position="48" frequency="12073000" polarization="0" t2mi_plp_id="0" t2mi_pid="4096" source="https://www.lyngsat.com/muxes/Astra-4A_Europe_12073-H.html" />
+	<stream position="48" frequency="12073000" polarization="0" t2mi_plp_id="0" t2mi_pid="4097" source="https://www.lyngsat.com/muxes/Astra-4A_Europe_12073-H.html" />
+	<!-- 16.0E Eutelsat 16A, 11402 V -->
+	<stream position="160" frequency="11402000" polarization="1" t2mi_plp_id="0" t2mi_pid="4095" source="https://www.lyngsat.com/muxes/Eutelsat-16A_Europe-B_11402-V.html" />
+	<!-- 23.5E Astra 3C, 12285 V -->
+	<stream position="235" frequency="12285000" polarization="1" t2mi_plp_id="0" t2mi_pid="4096" source="https://www.lyngsat.com/muxes/Astra-3C_East_12285-V.html" />
+	<stream position="235" frequency="12285000" polarization="1" t2mi_plp_id="0" t2mi_pid="4097" source="https://www.lyngsat.com/muxes/Astra-3C_East_12285-V.html" />
+	<!-- 40.0E Express AM7, 3878 L -->
+	<stream position="401" frequency="3878000" polarization="2" t2mi_plp_id="1" t2mi_pid="4100" source="https://www.lyngsat.com/muxes/Express-AM7_C-Fixed_3878-L.html" />
+	<!-- 46.0E Azerspace 1, 4160 V -->
+	<stream position="461" frequency="4160000" polarization="1" t2mi_plp_id="1" t2mi_pid="4051" source="https://www.lyngsat.com/muxes/Azerspace-1_Africa-and-Europe_4160-V.html" />
+	<!-- 46.0E Azerspace 1, 4180 V -->
+	<stream position="461" frequency="4180000" polarization="1" t2mi_plp_id="1" t2mi_pid="4052" source="https://www.lyngsat.com/muxes/Azerspace-1_Africa-and-Europe_4180-V.html" />
+	<!-- 53.0E Express AM6, 10840 V -->
+	<stream position="530" frequency="10840000" polarization="1" t2mi_plp_id="0" t2mi_pid="4096" source="https://www.lyngsat.com/muxes/Express-AM6_Ku-Fixed-1_10840-V.html" />
+	<stream position="530" frequency="10840000" polarization="1" t2mi_plp_id="1" t2mi_pid="4105" source="https://www.lyngsat.com/muxes/Express-AM6_Ku-Fixed-1_10840-V.html" />
+	<!-- 53.0E Express AM6, 10909 V -->
+	<stream position="530" frequency="10909000" polarization="1" t2mi_plp_id="1" t2mi_pid="4096" source="https://www.lyngsat.com/muxes/Express-AM6_Ku-Fixed-1_10909-V.html" />
+	<stream position="530" frequency="10909000" polarization="1" t2mi_plp_id="1" t2mi_pid="4097" source="https://www.lyngsat.com/muxes/Express-AM6_Ku-Fixed-1_10909-V.html" />
+	<stream position="530" frequency="10909000" polarization="1" t2mi_plp_id="1" t2mi_pid="4100" source="https://www.lyngsat.com/muxes/Express-AM6_Ku-Fixed-1_10909-V.html" />
+	<stream position="530" frequency="10909000" polarization="1" t2mi_plp_id="1" t2mi_pid="4102" source="https://www.lyngsat.com/muxes/Express-AM6_Ku-Fixed-1_10909-V.html" />
+	<stream position="530" frequency="10909000" polarization="1" t2mi_plp_id="1" t2mi_pid="4105" source="https://www.lyngsat.com/muxes/Express-AM6_Ku-Fixed-1_10909-V.html" />
+	<stream position="530" frequency="10909000" polarization="1" t2mi_plp_id="2" t2mi_pid="4105" source="https://www.lyngsat.com/muxes/Express-AM6_Ku-Fixed-1_10909-V.html" />
+	<!-- 172.0E Eutelsat 172B, 3888 H -->
+	<stream position="1721" frequency="3888000" polarization="0" t2mi_plp_id="0" t2mi_pid="64" source="https://www.lyngsat.com/muxes/Eutelsat-172B_C_3888-H.html" />
+</t2mi>
