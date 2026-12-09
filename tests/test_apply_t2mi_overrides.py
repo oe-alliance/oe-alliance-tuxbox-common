@@ -98,3 +98,32 @@ def test_repository_files_are_in_sync():
 	result = subprocess.run([sys.executable, join(ROOT, "tools", "apply_t2mi_overrides.py"), "--check"], capture_output=True, text=True)
 	assert result.returncode == 0, result.stderr
 	assert "WARNING" not in result.stderr, result.stderr
+
+
+MIS = """<?xml version="1.0" encoding="UTF-8"?>
+<satellites>
+	<sat name="3.0E Eutelsat 3B" flags="1" position="31">
+		<transponder frequency="4063000" symbol_rate="5000000" polarization="2" fec_inner="2" system="1" modulation="1" is_id="1" t2mi_plp_id="1" />
+		<transponder frequency="4063000" symbol_rate="5000000" polarization="2" fec_inner="2" system="1" modulation="1" is_id="4" t2mi_plp_id="0" />
+		<transponder frequency="4063000" symbol_rate="5000000" polarization="2" fec_inner="2" system="1" modulation="1" is_id="5" t2mi_plp_id="0" />
+	</sat>
+</satellites>
+"""
+
+
+def test_is_id_selects_the_stream():
+	lines = MIS.splitlines(keepends=True)
+	streams = [dict(stream(31, 4063000, 2, 0, 4100), is_id="5"), dict(stream(31, 4063000, 2, 0, 4098), is_id="4")]
+	new, messages = t2mi.apply(lines, streams)
+	text = "".join(new)
+	assert messages == [] and len(new) == len(lines)
+	assert 'is_id="4" t2mi_plp_id="0" t2mi_pid="4098"' in text and 'is_id="5" t2mi_plp_id="0" t2mi_pid="4100"' in text
+	assert 'is_id="1" t2mi_plp_id="1" />' in text
+
+
+def test_default_pid_keeps_one_line():
+	"""PLP 0 sent on 4096 and on 4097: the existing line stays 4096, a copy gets 4097."""
+	old, new, messages = run([stream(160, 11402000, 1, 0, 4096), stream(160, 11402000, 1, 0, 4097)])
+	text = "".join(new)
+	assert 't2mi_plp_id="0" />' in text and 't2mi_plp_id="0" t2mi_pid="4097" />' in text
+	assert len(new) == len(old) + 1

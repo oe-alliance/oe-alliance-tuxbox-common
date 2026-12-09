@@ -49,7 +49,8 @@ def readOverrides(path):
 			"frequency": int(get("frequency")),
 			"polarization": int(get("polarization")),
 			"plp": int(get("t2mi_plp_id")),
-			"pid": int(get("t2mi_pid", DEFAULT_PID))
+			"pid": int(get("t2mi_pid", DEFAULT_PID)),
+			"is_id": get("is_id")
 		})
 	return streams
 
@@ -67,7 +68,7 @@ def apply(lines, streams):
 				position = int(sat.group(1))
 			elif position == stream["position"] and TRANSPONDER.search(line):
 				values = attributes(line)
-				if int(values.get("polarization", -1)) == stream["polarization"] and abs(int(values.get("frequency", 0)) - stream["frequency"]) <= TOLERANCE:
+				if int(values.get("polarization", -1)) == stream["polarization"] and abs(int(values.get("frequency", 0)) - stream["frequency"]) <= TOLERANCE and stream.get("is_id") in (None, values.get("is_id")):
 					candidates.append((index, values))
 		name = f'{stream["position"]} {stream["frequency"]} pol {stream["polarization"]} plp {stream["plp"]} pid {stream["pid"]}'
 		if not candidates:
@@ -77,6 +78,9 @@ def apply(lines, streams):
 		if any(int(values.get("t2mi_pid", DEFAULT_PID)) == stream["pid"] for index, values in samePlp):
 			continue  # Already there.
 		withoutPid = [(index, values) for index, values in samePlp if "t2mi_pid" not in values]
+		# Keep one line without t2mi_pid when the same PLP is also listed on the default PID.
+		if any(other["pid"] == DEFAULT_PID and other["plp"] == stream["plp"] and other["position"] == stream["position"] and other["polarization"] == stream["polarization"] and abs(other["frequency"] - stream["frequency"]) <= TOLERANCE and other.get("is_id") == stream.get("is_id") for other in streams):
+			withoutPid = withoutPid[1:]
 		if withoutPid and stream["pid"] != DEFAULT_PID:
 			index = withoutPid[0][0]
 			lines[index] = setAttribute(lines[index], "t2mi_pid", stream["pid"], after="t2mi_plp_id")
@@ -109,7 +113,8 @@ def main(argv):
 		return 1
 	with open(satellites, "w", encoding="utf-8", newline="") as file:
 		file.write("".join(newLines))
-	print(f"satellites.xml updated ({sum(1 for old, new in zip(lines, newLines) if old != new) + len(newLines) - len(lines)} line(s)).")
+	added = len(newLines) - len(lines)
+	print(f"satellites.xml updated ({sum(1 for line in newLines if line not in lines) - added} line(s) changed, {added} added).")
 	return 0
 
 
