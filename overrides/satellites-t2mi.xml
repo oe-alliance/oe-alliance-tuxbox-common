@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	T2MI streams that are not listed on the LyngSat satellite pages, only on the
+	pages of the single transponders. tools/apply_t2mi_overrides.py adds them to
+	src/satellites.xml after every update, so they are not lost.
+
+	One line per T2MI stream:
+		position      orbital position as in satellites.xml (160 = 16.0E, -300 = 30.0W)
+		frequency     as in satellites.xml, matched within 2 MHz
+		polarization  as in satellites.xml (0 = H, 1 = V, 2 = L, 3 = R)
+		t2mi_plp_id   PLP id of the stream
+		t2mi_pid      PID that carries the T2MI stream (4096 is the enigma2 default)
+		source        where the values come from (optional, for reference only)
+
+	If satellites.xml already has the transponder with this PLP, t2mi_pid is added to it.
+	Otherwise a copy of the transponder with this PLP and PID is added.
+-->
+<t2mi>
+	<!-- 16.0E Eutelsat 16A, 11402 V -->
+	<stream position="160" frequency="11402000" polarization="1" t2mi_plp_id="0" t2mi_pid="4095" source="https://www.lyngsat.com/muxes/Eutelsat-16A_Europe-B_11402-V.html" />
+</t2mi>
